@@ -1,0 +1,30 @@
+# Dépendances
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Fichiers de session WhatsApp (contient les données d'authentification)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Fichiers d'environnement
+.env
+.env.local
+.env.*.local
+
+# Fichiers de l'IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Fichiers de build
+dist/
+build/
+
+# Logs
+logs/
+*.log
